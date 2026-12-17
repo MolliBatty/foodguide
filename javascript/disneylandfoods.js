@@ -1289,8 +1289,8 @@ const disneylandFoods = [
     park: "Disneyland",
     land: "Fantasyland",
     category: "Treat",
-    price: 0,
-    description: "",
+    price: 2.79,
+    description: "with Sprinkles",
   },
   {
     name: "Chocolate Croissant Cookie",
@@ -1333,6 +1333,16 @@ const disneylandFoods = [
 
 // ======= Mint Julep Bar =======
   {
+    name: "Enchanted Holiday Cocoa Dip",
+    restaurant: "Mint Julep Bar",
+    park: "Disneyland",
+    land: "New Orleans Square",
+    category: "Treat",
+    meals: ["Dessert"],
+    price: 1.39,
+    description: "whipped cocoa peppermint dip",
+  },
+  {
     name: "Mickey-shaped Beignets - 3 Pack",
     restaurant: "Mint Julep Bar",
     park: "Disneyland",
@@ -1348,7 +1358,7 @@ const disneylandFoods = [
     park: "Disneyland",
     land: "New Orleans Square",
     category: "Pastry",
-    meals: ["Lunch", "Dinner"],
+    meals: ["Dessert"],
     price: 11.49,
     description: "topped with Powdered Sugar",
   },
@@ -1493,6 +1503,16 @@ const disneylandFoods = [
     description: "Cauliflower Al Pastor, Corn Tortillas and House-made Salsa, served with Rice, Beans and a Lime Wedge",
   },
   {
+    name: "Pinwheels",
+    restaurant: "Rancho del Zocalo Restaurante",
+    park: "Disneyland",
+    land: "Frontierland",
+    category: "Taco",
+    meals: ["Lunch", "Dinner"],
+    price: 6.59,
+    description: "Fried Wheat Pinwheels served with Lemon Juice and Hot Sauce",
+  },
+  {
     name: "Fresas Con Crema",
     restaurant: "Rancho del Zocalo Restaurante",
     park: "Disneyland",
@@ -1532,6 +1552,26 @@ const disneylandFoods = [
   },
   // ======= Red Rose Taverne =======
 
+  {
+    name: "Christmas Stuff",
+    restaurant: "Red Rose Taverne",
+    park: "Disneyland",
+    land: "Fantasyland",
+    category: "Pastry",
+    meals: ["Dessert"],
+    price: 7.49,
+    description: "Green Mousse with a Brown Sugar Cake and Lingonberry Jam Center, topped with Holiday Sprinkles and a White Chocolate Star",
+  },
+  {
+    name: "Mickey Gingerbread",
+    restaurant: "Red Rose Taverne",
+    park: "Disneyland",
+    land: "Fantasyland",
+    category: "Cookie",
+    meals: ["Dessert"],
+    price: 8.99,
+    description: "Soft Gingerbread Mickey Cookie. Limit five (5) per person, per transaction",
+  },
   {
     name: "Breakfast Fantasyland Faire Fold",
     restaurant: "Red Rose Taverne",
@@ -1663,14 +1703,24 @@ const disneylandFoods = [
   },
   // ======= Refreshment Corner =======
   {
-    name: "Birria Potato",
+    name: "Philly Cheese Potato",
     restaurant: "Refreshment Corner",
     park: "Disneyland",
     land: "Main Street, U.S.A.",
     category: "Potato",
     meals: ["Lunch", "Dinner"],
     price: 14.99,
-    description: "Baked Potato filled with Beef Birria and Pepper Jack, topped with Salsa Verde and served with a side of Consomé",
+    description: "Baked Potato filled with Italian Sausage, Thinly-sliced Steak, Bell Peppers, Pepperoncini, Cheese Sauce and Cherry Pepper Spread",
+  },
+  {
+    name: "Spicy Firefly Chips",
+    restaurant: "Refreshment Corner",
+    park: "Disneyland",
+    land: "Main Street, U.S.A.",
+    category: "Chip",
+    meals: ["Lunch", "Dinner"],
+    price: 6.49,
+    description: "Spicy Corn Chips topped with Chili, Cheese and Jalapenos",
   },
   {
     name: "All-Beef Hot Dog Basket",
@@ -1756,8 +1806,18 @@ const disneylandFoods = [
     park: "Disneyland",
     land: "Main Street, U.S.A.",
     category: "Pretzel",
+    meals: ["Lunch", "Dinner"],
     price: 7.29,
     description: "Warm Cream Cheese-filled Pretzel",
+  },
+  {
+    name: "Hot Cocoa",
+    restaurant: "Refreshment Corner",
+    park: "Disneyland",
+    land: "Main Street, U.S.A.",
+    category: "Beverage",
+    price: 5.49,
+    description: "Warm Hot Cocoa delicious",
   },
   // ======= Ronto Roasters =======
 
