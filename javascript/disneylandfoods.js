@@ -1882,6 +1882,15 @@ const disneylandFoods = [
   // ======= Royal Street Veranda =======
 
   {
+    name: "New Orleans Mint Julep Float",
+    restaurant: "Royal Street Veranda",
+    park: "Disneyland",
+    land: "New Orleans Square",
+    category: "Beverage",
+    price: 9.79,
+    description: "Mango Sorbet topped with Mint Julep",
+  },
+  {
     name: "Cajun Caesar Chicken Po'Boy",
     restaurant: "Royal Street Veranda",
     park: "Disneyland",
@@ -2140,7 +2149,7 @@ const disneylandFoods = [
     description: "",
   },
   {
-    name: "SideCollard Greens",
+    name: "Side Collard Greens",
     restaurant: "Tiana’s Palace",
     park: "Disneyland",
     land: "New Orleans Square",
@@ -2312,16 +2321,7 @@ const disneylandFoods = [
     price: 3.99,
     description: "",
   },
-  {
-    name: "Dole Pineapple Juice",
-    restaurant: "The Tropical Hideaway",
-    park: "Disneyland",
-    land: "Adventureland",
-    category: "Beverage",
-    meals: ["Lunch", "Dinner"],
-    price: 4.79,
-    description: "",
-  },
+  
   // ======= Troubadour Tavern =======
   {
     name: "Pizza Girls Baked Potato",
@@ -2411,6 +2411,15 @@ const disneylandFoods = [
     category: "Beverage",
     price: 10.99,
     description: "Pineapple Limeade with Coconut Milk and Watermelon Ice Block",
+  },
+  {
+    name: "Hot Cocoa",
+    restaurant: "Troubadour Tavern",
+    park: "Disneyland",
+    land: "Fantasyland",
+    category: "Beverage",
+    price: 5.49,
+    description: "Polar Express worthy",
   },
 ];
  
