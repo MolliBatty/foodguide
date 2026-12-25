@@ -45,7 +45,7 @@ h3 {
 
 /* Header and navigation */
 header {
-    padding: 25px;
+    /* padding: 25px; */
     color: var(--accetn1);
     text-align: center;
 }
