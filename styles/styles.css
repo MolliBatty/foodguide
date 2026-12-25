@@ -531,3 +531,20 @@ footer {
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 16px;
 }
+/* Solid blue nav bar: title on the left, links on the right */
+body > header,
+.top header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 32px;
+    padding: 14px 24px;
+    background: var(--primarycolor);
+    animation: none;
+    border-bottom: 3px solid var(--secondarycolor);
+}
+
+header h1 {
+    padding-bottom: 0;
+}
