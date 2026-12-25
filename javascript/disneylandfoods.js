@@ -243,7 +243,7 @@ const disneylandFoods = [
   },
   {
     name: "Jungle Julep",
-    restaurant: "Bengla Barbecue",
+    restaurant: "Bengal Barbecue",
     park: "Disneyland",
     land: "Adventureland",
     category: "Beverage",
@@ -469,7 +469,7 @@ const disneylandFoods = [
   },
   {
     name: "Frozen Slush",
-    restaurant: "Eledweiss Snacks",
+    restaurant: "Edelweiss Snacks",
     park: "Disneyland",
     land: "Fantasyland",
     category: "Beverage",
@@ -539,7 +539,7 @@ const disneylandFoods = [
   },
   {
     name: "The Tenderverse",
-    restaurant: "Galactic",
+    restaurant: "Galactic Grill",
     park: "Disneyland",
     land: "Tomorrowland",
     category: "Chicken",
@@ -1184,7 +1184,7 @@ const disneylandFoods = [
   
   {
     name: "Jolly Holiday Combo",
-    restaurant: "Jolly Holiday Bkery Cafe",
+    restaurant: "Jolly Holiday Bakery Cafe",
     park: "Disneyland",
     land: "Main Street U.S.A.",
     category: "Sandwich",

@@ -1,0 +1,59 @@
+.food-list {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+    text-align: center;
+}
+
+#filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+#filters .dropdown {
+    max-width: 420px;
+    flex: 1 1 200px;
+}
+
+#filters .menu {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+#cards .pick em {
+    display: block;
+}
+
+#filters .menu {
+    display: block;
+    padding: 8px 14px;
+    text-align: left;
+}
+
+#filters .menu label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+#filters .menu input {
+    accent-color: var(--tertiarycolor);
+}
+
+#filters .dropdown:not([open]) .menu {
+    display: none;
+}

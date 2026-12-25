@@ -1,0 +1,523 @@
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Fredoka:wght@300..700&display=swap');
+
+:root {
+    --primarycolor: #1A0E89;
+    --secondarycolor: #25c6f7;
+    --tertiarycolor: #39016A;
+    --accetn1: white;
+    --accent2: black;
+    --gradient: linear-gradient(
+        to bottom,
+        #1A0E89 0%,
+        #1b278f 55%,
+        #218EED 100%
+    );
+    --main-font: "Berkshire Swash", cursive;
+    --text-font: "Fredoka", sans-serif;
+}
+
+/* General */
+* {
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--text-font);
+    background: white;
+    color: var(--tertiarycolor);
+    line-height: 1.5;
+}
+
+h1 {
+    font-family: var(--main-font);
+    padding-bottom: 15px;
+}
+
+h3 {
+    font: 400 2.2rem var(--main-font);
+    color: var(--primarycolor);
+    margin-bottom: 8px;
+}
+
+/* Header and navigation */
+header {
+    padding: 25px;
+    color: var(--accetn1);
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    position: relative;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2.5px;
+    background: var(--secondarycolor);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover::after,
+nav a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+/* Shifting header and hero colors */
+header,
+.hero {
+    background: linear-gradient(
+        90deg,
+        #1A0E89,
+        #1b6fd1,
+        #39016A,
+        #1A0E89
+    );
+    background-size: 300% 100%;
+    animation: colorshift 12s linear infinite;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 440px;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 18px;
+    padding: 60px 20px 90px;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font: 400 clamp(2.4rem, 7vw, 4.5rem)/1.15 var(--main-font);
+    text-shadow: 0 0 24px var(--secondarycolor);
+    max-width: 14ch;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 38ch;
+}
+
+.hero h2,
+.hero p {
+    position: relative;
+    z-index: 1;
+}
+
+/* Fireworks */
+.burst {
+    position: absolute;
+    width: 150px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: repeating-conic-gradient(var(--c) 0 3deg, transparent 3deg 20deg);
+    -webkit-mask: radial-gradient(transparent 25%, black 45%, transparent 70%);
+    mask: radial-gradient(transparent 25%, black 45%, transparent 70%);
+    animation: pop 3.5s ease-out infinite;
+}
+
+/* Buttons */
+.button {
+    position: relative;
+    z-index: 1;
+    background: white;
+    color: var(--primarycolor);
+    padding: 13px 30px;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 0 22px var(--secondarycolor);
+}
+
+section .button {
+    display: inline-block;
+}
+
+section:not(.night) .button {
+    background: var(--primarycolor);
+    color: white;
+}
+
+/* Boxed sections */
+section {
+    max-width: 900px;
+    width: calc(100% - 40px);
+    box-sizing: border-box;
+    margin: 32px auto;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(26, 14, 137, 0.15);
+}
+
+section > p {
+    margin-bottom: 28px;
+}
+
+section > p:last-child {
+    margin-bottom: 0;
+}
+
+.night {
+    background: var(--gradient);
+    color: white;
+}
+
+.night h3 {
+    color: white;
+}
+
+/* Footer */
+footer {
+    background: var(--tertiarycolor);
+    color: white;
+    text-align: center;
+    padding: 24px;
+    font-size: 0.9rem;
+}
+
+/* Color-changing header and hero */
+header,
+.hero {
+    background: #1A0E89;
+    animation: colorfade 9s ease-in-out infinite;
+}
+
+@keyframes colorfade {
+    0%,
+    100% {
+        background-color: #1A0E89;
+    }
+
+    33% {
+        background-color: #1784c7;
+    }
+
+    66% {
+        background-color: #6a1fb0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header,
+    .hero {
+        animation: none;
+    }
+}
+
+/* Animations */
+@keyframes colorshift {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.2);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.25);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header,
+    .hero,
+    .burst {
+        animation: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Aurora header and hero */
+@property --glow1 {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #1784c7;
+}
+
+@property --glow2 {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #1b5fe0;
+}
+
+header,
+.hero {
+    background-color: #1A0E89;
+    background-image:
+        radial-gradient(circle closest-side, var(--glow1), transparent),
+        radial-gradient(circle closest-side, var(--glow2), transparent),
+        radial-gradient(circle closest-side, var(--glow1), transparent);
+    background-size:
+        90vmax 90vmax,
+        80vmax 80vmax,
+        70vmax 70vmax;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    animation:
+        aurora 14s ease-in-out infinite alternate,
+        bluepurple 8s ease-in-out infinite alternate;
+}
+
+@keyframes aurora {
+    0% {
+        background-position:
+            0% 0%,
+            100% 0%,
+            50% 100%;
+    }
+
+    50% {
+        background-position:
+            80% 40%,
+            20% 30%,
+            0% 0%;
+    }
+
+    100% {
+        background-position:
+            40% 100%,
+            60% 80%,
+            100% 20%;
+    }
+}
+
+@keyframes bluepurple {
+    0%,
+    20% {
+        --glow1: #1784c7;
+        --glow2: #1b5fe0;
+    }
+
+    80%,
+    100% {
+        --glow1: #52128f;
+        --glow2: #39016A;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header,
+    .hero {
+        animation: none;
+    }
+}
+
+/* Shorter header and hero */
+header {
+    padding: 14px 20px;
+}
+
+h1 {
+    padding-bottom: 6px;
+}
+
+.hero {
+    min-height: 280px;
+    padding: 32px 20px;
+    gap: 12px;
+}
+
+.hero h2 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    header,
+    .hero {
+        background-attachment: scroll;
+    }
+
+    header {
+        padding: 12px;
+    }
+
+    nav {
+        gap: 10px 18px;
+        font-size: 0.95rem;
+    }
+
+    nav a {
+        padding: 6px 0;
+    }
+
+    .hero {
+        min-height: 240px;
+        padding: 28px 16px;
+    }
+
+    .burst {
+        width: 90px;
+    }
+
+    section {
+        width: calc(100% - 24px);
+        margin: 20px auto;
+        padding: 28px 16px;
+    }
+
+    h3 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Aurora footer */
+footer {
+    background-color: #1A0E89;
+    background-image:
+        radial-gradient(circle closest-side, var(--glow1), transparent),
+        radial-gradient(circle closest-side, var(--glow2), transparent),
+        radial-gradient(circle closest-side, var(--glow1), transparent);
+    background-size:
+        90vmax 90vmax,
+        80vmax 80vmax,
+        70vmax 70vmax;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    animation:
+        aurora 14s ease-in-out infinite alternate,
+        bluepurple 8s ease-in-out infinite alternate;
+}
+
+@media (max-width: 600px) {
+    footer {
+        background-attachment: scroll;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    footer {
+        animation: none;
+    }
+}
+
+/* One shared background for header and hero */
+.top {
+    background-color: #1A0E89;
+    background-image:
+        radial-gradient(circle closest-side, var(--glow1), transparent),
+        radial-gradient(circle closest-side, var(--glow2), transparent),
+        radial-gradient(circle closest-side, var(--glow1), transparent);
+    background-size:
+        90vmax 90vmax,
+        80vmax 80vmax,
+        70vmax 70vmax;
+    background-repeat: no-repeat;
+    animation:
+        aurora 14s ease-in-out infinite alternate,
+        bluepurple 8s ease-in-out infinite alternate;
+}
+
+.top header,
+.top .hero {
+    background: none;
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .top {
+        animation: none;
+    }
+}
+
+/* Favorites */
+.star {
+    font-size: 1.6rem;
+    line-height: 1;
+    color: #6a1fb0;
+    background: none;
+    border: none;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Lighter purple on the dark blue box */
+.near-box .star {
+    color: #c9a6ff;
+}
+
+/* Star sits to the left of the food item */
+.dish > .star,
+.pick > .star {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    align-self: start;
+}
+
+.pick > .star {
+    grid-row: 1 / span 4;
+}
+
+.pick:has(> .star) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    align-content: start;
+}
+
+.pick:has(> .star) > :not(.star) {
+    grid-column: 2;
+}
+
+#favorite-list {
+    display: block;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+#favorite-list li {
+    padding: 8px 0;
+    border: none;
+    border-bottom: 1px solid var(--secondarycolor);
+    border-radius: 0;
+}
+
+#favorite-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}

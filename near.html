@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find Food Near You | Magical Bites</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/near.css">
+
+</head>
+<body>
+    <header>
+        <h1>Magical Bites</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="near.html">Find Food Near You</a>
+            <a href="plan.html">Plan Your Day</a>
+        </nav>
+    </header>
+
+    <main class="finder">
+        <h3>Find Food Near You</h3>
+        <input id="search" type="search" placeholder="Search a ride, land, restaurant or food" aria-label="Search">
+        <div id="areas"></div>
+        <p id="status" aria-live="polite">Search or tap the land you’re in.</p>
+        <div id="results"></div>
+        <div id="featured"></div>
+    </main>
+
+    <footer>Magical Bites is an unofficial fan guide, not affiliated with Disney.</footer>
+
+    <script src="javascript/locations.js"></script>
+    <script src="javascript/disneylandfoods.js"></script>
+    <script src="javascript/dcafoods.js"></script>
+    <script src="javascript/favorites.js"></script>
+    <script src="javascript/near.js"></script>
+</body>
+</html>

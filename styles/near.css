@@ -1,0 +1,340 @@
+header {
+    padding: 36px 20px;
+}
+
+.finder {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+    text-align: center;
+}
+
+#search {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 12px 0;
+    padding: 14px 20px;
+    font: 1rem var(--text-font);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 40px;
+}
+
+.dropdown {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.dropdown summary {
+    list-style: none;
+    padding: 14px 24px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(90deg, #1A0E89, #39016A);
+    border-radius: 40px;
+    box-shadow: 0 6px 18px rgba(57, 1, 106, 0.25);
+    cursor: pointer;
+}
+
+.dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdown summary::after {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-left: 12px;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+    transform: translateY(-3px) rotate(45deg);
+}
+
+.dropdown[open] summary::after {
+    transform: translateY(1px) rotate(225deg);
+}
+
+.menu {
+    display: block;
+    margin-top: 10px;
+    padding: 16px;
+    background: white;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 24px;
+}
+
+.dropdown:not([open]) .menu {
+    display: none;
+}
+
+.menu p {
+    width: fit-content;
+    margin: 8px auto;
+    font: 1.3rem var(--main-font);
+    color: var(--primarycolor);
+    border-bottom: 2px solid var(--secondarycolor);
+}
+
+#areas .menu {
+    max-height: 320px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+#areas .menu button {
+    display: block;
+    width: 100%;
+    padding: 6px 10px;
+    font: 0.95rem var(--text-font);
+    text-align: left;
+    color: var(--tertiarycolor);
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#areas .menu button.land {
+    font-weight: 700;
+}
+
+#areas .menu button.ride {
+    padding-left: 26px;
+}
+
+#areas .menu button:hover,
+#areas .menu button:focus-visible {
+    color: white;
+    background: var(--tertiarycolor);
+}
+
+.craving-title {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font: 1.5rem var(--main-font);
+    color: var(--primarycolor);
+}
+
+.cravings {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.cravings button {
+    padding: 10px 18px;
+    font: 500 1rem var(--text-font);
+    color: var(--tertiarycolor);
+    background: linear-gradient(135deg, #eaf8ff, #f3eaff);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+.cravings button:hover,
+.cravings button:focus-visible {
+    color: white;
+    background: var(--tertiarycolor);
+}
+
+.pick {
+    padding: 20px;
+    color: var(--tertiarycolor);
+    background: linear-gradient(135deg, #eaf8ff, #f3eaff);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(26, 14, 137, 0.12);
+}
+
+.pick b,
+.pick span,
+.pick strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.finder [hidden] {
+    display: none !important;
+}
+
+#status {
+    margin: 20px 0 12px;
+    font-weight: 600;
+}
+
+.choice-title {
+    margin: 36px 0 12px;
+    font: 1.6rem var(--main-font);
+    color: var(--primarycolor);
+}
+
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 28px;
+}
+
+.choices button,
+.back {
+    padding: 4px 0;
+    font: 500 1.1rem var(--text-font);
+    color: var(--tertiarycolor);
+    background: none;
+    border: none;
+    border-bottom: 3px solid var(--secondarycolor);
+    cursor: pointer;
+}
+
+.choices button:hover,
+.choices button:focus-visible {
+    color: #1b6fd1;
+    border-bottom-color: var(--tertiarycolor);
+}
+
+.restaurant {
+    padding: 14px 0;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.restaurant summary {
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.restaurant small {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.dish {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-content: start;
+    gap: 2px 12px;
+    padding: 14px 0;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.dish span {
+    grid-column: 2 / -1;
+    font-size: 0.9rem;
+}
+
+#areas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+#areas .dropdown summary {
+    padding: 24px;
+    font-size: 1.15rem;
+}
+
+.meal-filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+    margin-top: 24px;
+}
+
+.meal-filter p {
+    width: 100%;
+    font-weight: 600;
+}
+
+.meal-filter label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.meal-filter input {
+    accent-color: var(--tertiarycolor);
+}
+
+/* "Food near ..." box */
+.near-box {
+    text-align: left;
+    margin: 20px 0;
+    padding: 20px;
+    color: white;
+    background: var(--primarycolor);
+    border-radius: 24px;
+}
+
+.near-box #status {
+    margin: 0 0 8px;
+    padding-bottom: 10px;
+    font: 1.6rem var(--main-font);
+    border-bottom: 2px solid var(--secondarycolor);
+}
+
+/* Start screen box */
+#areas {
+    padding: 28px 20px;
+    background: linear-gradient(135deg, #eaf8ff, #f3eaff);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 24px;
+}
+
+.how-to {
+    max-width: 46ch;
+}
+/* Meal filter as a row of toggle buttons */
+.meal-filter {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.meal-filter p {
+    grid-column: 1 / -1;
+}
+
+.meal-filter label {
+    position: relative;
+    justify-content: center;
+    padding: 10px 4px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--tertiarycolor);
+    background: white;
+    border: 2px solid var(--tertiarycolor);
+    border-radius: 40px;
+}
+
+/* Hides the checkbox but keeps it usable */
+.meal-filter input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Button is on */
+.meal-filter label:has(input:checked) {
+    color: white;
+    background: var(--tertiarycolor);
+}
+
+/* Keyboard users can see where they are */
+.meal-filter label:has(input:focus-visible) {
+    outline: 3px solid var(--secondarycolor);
+    outline-offset: 2px;
+}
+/* Keeps the description from running under the price */
+.dish span {
+    grid-column: 2;
+    max-width: 60ch;
+}

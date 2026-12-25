@@ -1,17 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Magical Bites</title>
     <link rel="stylesheet" href="styles/styles.css">
-    <script src="javascript/main.js" defer></script>
 </head>
 <body>
-    <header></header>
+    <div class="top">
+        <header>
+            <h1>Magical Bites</h1>
+            <nav>
+                <a href="near.html">Find Food Near You</a>
+                <a href="plan.html">Plan Your Day</a>
+            </nav>
+        </header>
+
+        <div class="hero">
+            <div class="burst" style="--c:#25c6f7; top:8%; left:6%" aria-hidden="true"></div>
+            <div class="burst" style="--c:#ffd76a; top:14%; right:7%; animation-delay:1.2s" aria-hidden="true"></div>
+            <div class="burst" style="--c:#ff8fd8; bottom:14%; left:18%; animation-delay:2.3s" aria-hidden="true"></div>
+            <h2>Every bite is a little magic</h2>
+            <p>Discover Disney park treats, find what’s close, and plan a delicious day.</p>
+            <a class="button" href="food.html">Explore the food</a>
+        </div>
+    </div>
+
     <main>
-        <!-- meal plan your day -->
+        <section>
+            <h3>My Favorites</h3>
+            <ul id="favorite-list"></ul>
+            <p><a class="button" href="favorites.html">See all favorites</a></p>
+        </section>
+        <section class="night">
+            <h3>Find Food Near You</h3>
+            <p>Pick the craving, then follow your nose.</p>
+            <p><a class="button" href="near.html">Find food</a></p>
+        </section>
+
+        <section>
+            <h3>Plan Your Day</h3>
+            <p>Three meals, one happily fed day.</p>
+            <p><a class="button" href="plan.html">Start planning</a></p>
+        </section>
     </main>
-    <footer></footer>
+
+    <footer>Magical Bites is an unofficial fan guide, not affiliated with Disney.</footer>
+    <script src="javascript/favorites.js"></script>
 </body>
 </html>
