@@ -34,7 +34,7 @@ body {
 
 h1 {
     font-family: var(--main-font);
-    padding-bottom: 20px;
+    /* padding-bottom: 20px; */
 }
 
 h3 {
@@ -48,6 +48,10 @@ header {
     padding: 25px;
     color: var(--accetn1);
     text-align: center;
+}
+
+header h1{
+    padding-top: 20px;
 }
 
 nav {
