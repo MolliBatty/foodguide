@@ -62,6 +62,7 @@ nav a {
     display: inline-block;
     color: white;
     text-decoration: none;
+    padding-top: 6px;
 }
 
 nav a::after {
