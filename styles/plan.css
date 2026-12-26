@@ -94,3 +94,10 @@ main > section > h3 { color: white; }
 #plan .slot h4 {
     padding-bottom: 16px;
 }
+
+/* Phones held sideways: taller picker, and the whole box scrolls */
+@media (max-height: 500px) {
+    dialog { height: 94vh; overflow-y: auto; }
+    dialog[open] { display: block; }
+    #choices { overflow: visible; }
+}
