@@ -21,7 +21,7 @@ const popcornCarts = [
     },
     {
         name: "Popcorn near Central Plaza",
-        location: "Main Street U.S.A.",
+        location: "Main Street, U.S.A",
         park: "Disneyland"
     },
     {
@@ -31,7 +31,7 @@ const popcornCarts = [
     },
     {
         name: "Popcorn near City Hall",
-        location: "Main Street U.S.A.",
+        location: "Main Street, U.S.A.",
         park: "Disneyland"
     },
     {

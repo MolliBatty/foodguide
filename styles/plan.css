@@ -89,3 +89,8 @@ main > section > h3 { color: white; }
 @keyframes slide-up {
     from { transform: translateY(60px); opacity: 0; }
 }
+
+/* Space under each meal title */
+#plan .slot h4 {
+    padding-bottom: 16px;
+}

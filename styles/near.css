@@ -343,3 +343,67 @@ header {
 #areas .menu p:not(:first-child) {
     margin-top: 32px;
 }
+
+/* Fits the five meal buttons, wrapping on small screens */
+.meal-filter {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+/* Centered meal buttons */
+.meal-filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.meal-filter p { font-size: 1.25rem; text-align: center; }
+.meal-filter label { min-width: 110px; padding: 10px 18px; }
+.meal-filter label:has(input:checked) {
+    background: linear-gradient(135deg, #1b6fd1, #39016A);
+    border-color: transparent;
+    background-origin: border-box;
+}
+
+/* Clearer order: page title, then choices, then details */
+.finder > h3 { font-size: clamp(2.4rem, 7vw, 3.4rem); }
+#areas .dropdown summary { font: 1.7rem var(--main-font); text-align: center; }
+.how-to { font-size: 1.05rem; }
+
+/* Back to start as a real button */
+.finder .back {
+    display: block;
+    margin: 8px auto 16px;
+    padding: 12px 28px;
+    color: white;
+    background: var(--primarycolor);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 40px;
+    box-shadow: 0 6px 18px rgba(26, 14, 137, 0.25);
+}
+.finder .back:hover,
+.finder .back:focus-visible { background: var(--tertiarycolor); }
+
+/* Park buttons */
+#areas .craving-title { margin: 0; font-size: 1.7rem; }
+.park-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.park-buttons button {
+    padding: 12px 22px;
+    font: 600 1rem var(--text-font);
+    color: white;
+    background: linear-gradient(135deg, #1b6fd1, #39016A);
+    border: 2px solid var(--secondarycolor);
+    border-radius: 40px;
+    cursor: pointer;
+}
+.park-buttons button:hover,
+.park-buttons button:focus-visible { background: var(--tertiarycolor); }
+
+/* Light blue food names in the "near" box */
+.near-box .dish b {
+    color: #a9e4fb;
+}

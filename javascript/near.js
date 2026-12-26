@@ -5,7 +5,7 @@ const landKey = (land) => clean(land).startsWith("main") ? "main street usa" : c
 // An item's land or category can be one value or a list
 const landsOf = (item) => [].concat(item.land).map(landKey);
 
-const foods = [...disneylandFoods, ...dcaFoods].filter((item) => item.name && item.land);
+const foods = [...disneylandFoods, ...dcaFoods, ...cartFoods].filter((item) => item.name && item.land);
 
 // One display name per land
 const lands = new Map();
@@ -66,7 +66,7 @@ const filter = add(main, "div", "", "meal-filter");
 main.insertBefore(filter, status);
 add(filter, "p", "✨ Which feast is calling?");
 
-["Breakfast", "Lunch", "Dinner", "Dessert"].forEach((meal) => {
+["Breakfast", "Lunch", "Dinner", "Dessert", "Snack"].forEach((meal) => {
     const row = add(filter, "label", "");
     const box = add(row, "input", "");
     box.type = "checkbox";
@@ -210,8 +210,25 @@ addChoices("What are you craving?", [
     ["Sandwiches", hasWord("sandwich")],
     ["Pasta", hasWord("pasta")],
     ["Churros", hasWord("churro")],
+    ["Popcorn", hasWord("popcorn")],
     ["Ice cream", hasWord("ice cream")]
 ]);
+
+// Buttons to see everything in one park or both
+add(areas, "p", "Or see all the food", "craving-title");
+const parks = add(areas, "div", "", "park-buttons");
+
+[
+    ["Disneyland", "Disneyland"],
+    ["Disney California Adventure", "Disney California Adventure"],
+    ["Both parks", ""]
+].forEach(([text, park]) => {
+    const button = add(parks, "button", text);
+    button.type = "button";
+    button.addEventListener("click", () => {
+        showPlaces(foods.filter((item) => !park || item.park === park), "All food: " + text);
+    });
+});
 
 // The start screen has no search bar
 search.hidden = true;

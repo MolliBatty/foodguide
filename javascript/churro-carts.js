@@ -51,12 +51,12 @@ const churroCarts = [
     },
     {
         name: "Churros near Sleeping Beauty Castle",
-        location: "Main Street U.S.A.",
+        location: "Main Street, U.S.A",
         park: "Disneyland"
     },
     {
         name: "Churros near Town Square",
-        location: "Main Street U.S.A.",
+        location: "Main Street, U.S.A",
         park: "Disneyland"
     },
     {

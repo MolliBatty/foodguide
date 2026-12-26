@@ -5,7 +5,7 @@
     const picker = byId("picker");
 
     // Drinks are left out. Snacks can be any food.
-    const foods = [...disneylandFoods, ...dcaFoods].filter(
+    const foods = [...cartFoods, ...disneylandFoods, ...dcaFoods].filter(
         (food) => food.name && ![].concat(food.category).includes("Beverage")
     );
 
