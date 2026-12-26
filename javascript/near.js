@@ -151,7 +151,7 @@ function showDishes(title, test) {
 }
 
 // Start screen instructions
-add(areas, "p", "Choose where you are or what you’re craving. Then check a meal to narrow your results, and tap a star to save a favorite.", "how-to");
+add(areas, "p", "Choose where you are or what you’re craving. Then check a meal to narrow your results, and tap a star to save a favorite. Disclaimer: Not every restaurant is listed. Kids meals are not listed.", "how-to");
 
 // Ride and land dropdown
 const dropdown = add(areas, "details", "", "dropdown");
