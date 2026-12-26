@@ -1,0 +1,79 @@
+#plan { text-align: left; }
+.slot { padding: 16px 0; border-bottom: 1px solid var(--secondarycolor); }
+.slot h4 { font: 400 1.6rem var(--main-font); color: var(--primarycolor); }
+.chosen { margin: 8px 0 14px; }
+.chosen b { margin-right: 10px; }
+.chosen span { display: block; }
+
+main button, dialog button, dialog input, dialog select {
+    font: inherit;
+    color: var(--primarycolor);
+    background: white;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 20px;
+    padding: 6px 16px;
+    cursor: pointer;
+}
+.actions { display: flex; gap: 8px; margin-top: 6px; }
+.slot .add { background: var(--primarycolor); border-color: var(--primarycolor); color: white; }
+#total { margin: 20px 0 12px; font-size: 1.3rem; font-weight: 600; }
+
+dialog {
+    width: min(560px, calc(100% - 24px));
+    height: 80vh;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 3px solid var(--secondarycolor);
+    border-radius: 24px;
+    color: var(--tertiarycolor);
+}
+dialog::backdrop { background: rgba(26, 14, 137, 0.6); }
+#close { float: right; margin-top: -52px; }
+#find, #park { width: 100%; box-sizing: border-box; margin-bottom: 8px; }
+#choices button {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    text-align: left;
+    border-radius: 12px;
+}
+#choices span { display: block; font-size: 0.9rem; }
+
+/* Only the food list scrolls, inside the rounded box */
+dialog { overflow: hidden; }
+dialog[open] { display: flex; flex-direction: column; }
+dialog > * { flex-shrink: 0; }
+#picker-title { padding-right: 100px; }
+#close { float: none; position: absolute; top: 20px; right: 20px; margin: 0; }
+#choices {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--secondarycolor) #d9f4fd;
+}
+
+/* Movable snacks */
+.actions { flex-wrap: wrap; }
+.actions button:disabled { opacity: 0.4; cursor: default; }
+#plan .add-snack { margin-top: 16px; background: var(--primarycolor); border-color: var(--primarycolor); color: white; }
+
+/* More color (this file only loads on the planner page) */
+body { background: linear-gradient(#c9eefc, #e6d8fb); }
+main > section {
+    background: linear-gradient(160deg, var(--primarycolor), #6a1fb0);
+    color: white;
+}
+main > section > h3 { color: white; }
+#plan { color: var(--tertiarycolor); }
+.slot { margin-bottom: 14px; padding: 16px; border: none; border-radius: 18px; }
+.breakfast { background: #e4f8ff; }
+.lunch { background: #a9e4fb; }
+.dinner { background: #dcd6ff; }
+.snack { background: #cda1ff; }
+#clear { border-color: var(--secondarycolor); }
+#plan .add-snack { background: var(--secondarycolor); border-color: var(--secondarycolor); color: var(--primarycolor); }
+dialog { background: #e8f7fe; }
+#choices button:nth-child(even) { background: #f0e6ff; }
