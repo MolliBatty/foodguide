@@ -69,11 +69,23 @@ main > section {
 main > section > h3 { color: white; }
 #plan { color: var(--tertiarycolor); }
 .slot { margin-bottom: 14px; padding: 16px; border: none; border-radius: 18px; }
-.breakfast { background: #e4f8ff; }
+.breakfast { background: #d6f3fd; }
 .lunch { background: #a9e4fb; }
-.dinner { background: #dcd6ff; }
-.snack { background: #cda1ff; }
+.dinner { background: #cfc9f7; }
+.snack { background: #e4d3f7; }
 #clear { border-color: var(--secondarycolor); }
 #plan .add-snack { background: var(--secondarycolor); border-color: var(--secondarycolor); color: var(--primarycolor); }
-dialog { background: #e8f7fe; }
-#choices button:nth-child(even) { background: #f0e6ff; }
+
+/* Animations, skipped for people who prefer reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+    .pop { animation: pop-in 0.45s ease-out; }
+    dialog[open] { animation: slide-up 0.3s ease-out; }
+}
+@keyframes pop-in {
+    0% { transform: scale(0.85); opacity: 0; }
+    70% { transform: scale(1.03); opacity: 1; }
+    100% { transform: scale(1); }
+}
+@keyframes slide-up {
+    from { transform: translateY(60px); opacity: 0; }
+}

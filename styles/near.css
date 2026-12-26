@@ -338,3 +338,8 @@ header {
     grid-column: 2;
     max-width: 60ch;
 }
+
+/* Space between the two parks in the dropdown */
+#areas .menu p:not(:first-child) {
+    margin-top: 32px;
+}

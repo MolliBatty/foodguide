@@ -24,6 +24,7 @@
 
     let slot = "";
     let swapIndex = null;
+    let fresh = null; // the food just chosen, so only it pops in
 
     function add(parent, tag, text, className) {
         const element = document.createElement(tag);
@@ -55,7 +56,7 @@
     const when = (snack) => snack.when ?? 3;
 
     function chosen(parent, name, food, index) {
-        const row = add(parent, "div", "", "chosen");
+        const row = add(parent, "div", "", food === fresh ? "chosen pop" : "chosen");
         add(row, "b", food.name);
         add(row, "strong", price(food));
         add(row, "span", food.restaurant + ", " + food.park);
@@ -114,34 +115,51 @@
         picker.showModal();
     }
 
+    // Ignores capitals, apostrophes, accents and symbols: "tianas" finds "Tiana’s"
+    const clean = (text) =>
+        String(text).normalize("NFD").replace(/[\u0300-\u036f'’®.!:]/g, "").toLowerCase();
+
     function list() {
-        const words = byId("find").value.trim().toLowerCase();
+        const words = clean(byId("find").value.trim());
         const park = byId("park").value;
         const box = byId("choices");
         box.textContent = "";
+
+        const matches = (food) => clean([food.name, food.restaurant, food.category].join(" ")).includes(words);
 
         const found = foods.filter(
             (food) =>
                 fits(food, slot) &&
                 (!park || food.park === park) &&
-                [food.name, food.restaurant, food.category].join(" ").toLowerCase().includes(words)
+                matches(food, words)
         );
 
         found.forEach((food) => {
             const choice = button(box, "", () => {
                 const { name, restaurant, park, price } = food;
                 const picked = { name, restaurant, park, price };
-                if (swapIndex === null) plan[slot].push(picked);
-                else plan[slot][swapIndex] = { ...picked, when: plan[slot][swapIndex].when };
+                if (swapIndex === null) {
+                    plan[slot].push(picked);
+                    fresh = picked;
+                } else {
+                    fresh = { ...picked, when: plan[slot][swapIndex].when };
+                    plan[slot][swapIndex] = fresh;
+                }
                 picker.close();
                 save();
+                fresh = null;
             });
             add(choice, "b", food.name + " " + price(food));
             add(choice, "span", food.restaurant + ", " + food.park);
             if (food.season) add(choice, "span", food.season + " item");
         });
 
-        if (!found.length) add(box, "p", "No matches. Try another word or choose both parks.");
+        if (!found.length) {
+            const elsewhere = foods.some((food) => (!park || food.park === park) && matches(food));
+            add(box, "p", elsewhere
+                ? "Nothing matching is tagged for " + slot.toLowerCase() + ". Look under Add a snack to see all foods."
+                : "No matches. Try another word or choose both parks.");
+        }
     }
 
     byId("find").addEventListener("input", list);
