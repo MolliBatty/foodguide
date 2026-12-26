@@ -1,0 +1,29 @@
+/* Dark mode */
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body { background: #0d0838; color: #e8e4ff; }
+html[data-theme="dark"] h3, html[data-theme="dark"] .craving-title, html[data-theme="dark"] .menu p, html[data-theme="dark"] #areas .menu p, html[data-theme="dark"] .slot h4 { color: #a9e4fb; }
+html[data-theme="dark"] section:not(.night), html[data-theme="dark"] #areas, html[data-theme="dark"] .menu, html[data-theme="dark"] .pick, html[data-theme="dark"] dialog { background: #191056; color: #e8e4ff; }
+html[data-theme="dark"] #areas .menu button, html[data-theme="dark"] .meal-filter p, html[data-theme="dark"] .choices button { color: #e8e4ff; }
+html[data-theme="dark"] #areas .menu button:hover { background: #6a1fb0; }
+html[data-theme="dark"] .meal-filter label, html[data-theme="dark"] .cravings button, html[data-theme="dark"] #search, html[data-theme="dark"] #find, html[data-theme="dark"] #park, html[data-theme="dark"] #close, html[data-theme="dark"] #clear, html[data-theme="dark"] .actions button, html[data-theme="dark"] #choices button { background: #241a6b; color: #e8e4ff; border-color: #25c6f7; }
+html[data-theme="dark"] .meal-filter label:has(input:checked) { background: linear-gradient(135deg, #1b6fd1, #6a1fb0); color: white; }
+html[data-theme="dark"] section:not(.night) .button, html[data-theme="dark"] .slot .add { background: #1b6fd1; border-color: #25c6f7; color: white; }
+html[data-theme="dark"] #plan { color: #e8e4ff; }
+html[data-theme="dark"] .breakfast { background: #12406b; }
+html[data-theme="dark"] .lunch { background: #0f3460; }
+html[data-theme="dark"] .dinner { background: #2e1a6e; }
+html[data-theme="dark"] .snack { background: #43167a; }
+html[data-theme="dark"] .star { color: #c9a6ff; }
+html[data-theme="dark"] .restaurant, html[data-theme="dark"] .dish { border-color: #3b3288; }
+html[data-theme="dark"] main > section:has(#plan) { background: linear-gradient(160deg, #191056, #2b0a52); }
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    background: transparent;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 50%;
+    cursor: pointer;
+}
+header nav { align-items: center; }
