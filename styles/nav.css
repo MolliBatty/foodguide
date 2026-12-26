@@ -1,0 +1,35 @@
+/* One top bar for every page: links on the left, title on the right */
+body header.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 32px;
+    padding: 14px 24px;
+}
+.site-header nav { justify-content: flex-start; align-items: center; gap: 10px 24px; }
+.site-header h1.name { margin-left: auto; padding: 0; font-size: 2rem; }
+.site-header h1 a { color: white; text-decoration: none; }
+.site-header nav a[aria-current="page"]::after { transform: scaleX(1); }
+
+/* Phones: title on top right, links underneath on the left */
+@media (max-width: 700px) {
+    body header.site-header { flex-direction: column; flex-wrap: nowrap; align-items: stretch; padding: 12px 16px; }
+    .site-header h1.name { order: -1; text-align: right; }
+    .site-header nav { gap: 8px 14px; font-size: 0.9rem; }
+    .theme-toggle { margin-left: auto; }
+}
+
+/* Fade between light and dark */
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 0.6s; }
+.theme-toggle.spin { animation: spin 0.6s ease-out; }
+@keyframes spin {
+    from { transform: rotate(-180deg) scale(0.6); }
+}
+
+/* Phones: sun and moon sits beside the title, so it needs no extra line */
+@media (max-width: 700px) {
+    body header.site-header { position: relative; }
+    .site-header .theme-toggle { position: absolute; top: 12px; left: 16px; margin: 0; }
+}

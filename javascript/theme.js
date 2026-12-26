@@ -19,7 +19,7 @@
             button.textContent = dark ? "☀️" : "🌙";
             button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
         };
-        button.addEventListener("click", () => {
+        const change = () => {
             root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
             try {
                 localStorage.setItem("magicalTheme", root.dataset.theme);
@@ -27,7 +27,17 @@
                 // The choice lasts until the page is closed
             }
             paint();
+        };
+        button.addEventListener("click", () => {
+            const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (still || !document.startViewTransition) {
+                change();
+            } else {
+                document.startViewTransition(change);
+            }
+            if (!still) button.classList.add("spin");
         });
+        button.addEventListener("animationend", () => button.classList.remove("spin"));
         paint();
         document.querySelector("header nav").appendChild(button);
     });
