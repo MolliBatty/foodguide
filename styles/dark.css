@@ -13,7 +13,7 @@ html[data-theme="dark"] .breakfast { background: #12406b; }
 html[data-theme="dark"] .lunch { background: #0f3460; }
 html[data-theme="dark"] .dinner { background: #2e1a6e; }
 html[data-theme="dark"] .snack { background: #43167a; }
-html[data-theme="dark"] .star { color: #c9a6ff; }
+html[data-theme="dark"] .star { color: #ffc933; }
 html[data-theme="dark"] .restaurant, html[data-theme="dark"] .dish { border-color: #3b3288; }
 html[data-theme="dark"] main > section:has(#plan) { background: linear-gradient(160deg, #191056, #2b0a52); }
 
@@ -27,3 +27,7 @@ html[data-theme="dark"] main > section:has(#plan) { background: linear-gradient(
     cursor: pointer;
 }
 header nav { align-items: center; }
+
+/* Gold stars on every page, in both modes */
+body .star,
+html[data-theme] .star { color: #ffc933; }
