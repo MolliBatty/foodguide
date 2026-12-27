@@ -172,3 +172,10 @@ html[data-theme="dark"] .seasonal-row,
 html[data-theme="dark"] .seasonal-row select,
 html[data-theme="dark"] .seasonal-close { background: #141414; color: #f2f2f2; }
 html[data-theme="dark"] .seasonal-popup h3 + div { scrollbar-color: #b3122b black; }
+
+/* Tab font */
+.seasonal-tab { font: 400 1.25rem var(--main-font); }
+
+/* Gold stars in light and dark mode (beats the purple in dark.css) */
+body .seasonal-row .star,
+html[data-theme] .seasonal-row .star { color: #ffc933; }
