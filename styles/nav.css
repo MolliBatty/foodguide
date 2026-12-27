@@ -56,5 +56,5 @@ body {
     min-height: 100vh;
     min-height: 100dvh;
 }
-body > main { width: 100%; box-sizing: border-box; }
-body > footer { margin-top: auto; }
+body > main { width: 100%; box-sizing: border-box; flex: 1 0 auto; }
+body > footer { flex-shrink: 0; }
