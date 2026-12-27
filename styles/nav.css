@@ -33,3 +33,18 @@ body header.site-header {
     body header.site-header { position: relative; }
     .site-header .theme-toggle { position: absolute; top: 12px; left: 16px; margin: 0; }
 }
+
+/* Links and title together on the right */
+body header.site-header { justify-content: flex-end; }
+.site-header h1.name { margin-left: 0; }
+.site-header nav { justify-content: flex-end; }
+
+/* Magical Bites on the left, links on the right */
+.site-header h1.name { order: -1; margin: 0 auto 0 0; }
+.site-header nav { margin-left: auto; justify-content: flex-end; }
+
+@media (max-width: 700px) {
+    .site-header h1.name { text-align: left; }
+    .site-header nav { margin: 0; }
+    .site-header .theme-toggle { left: auto; right: 16px; }
+}

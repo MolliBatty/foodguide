@@ -407,3 +407,22 @@ header {
 .near-box .dish b {
     color: #a9e4fb;
 }
+
+/* Favorite cards */
+#favorite-cards {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+.pick.fav { text-align: left; }
+.fav-head {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--secondarycolor);
+}
+.fav-head .star { font-size: 2rem; }
+.fav-head b { margin: 0; font-size: 1.3rem; line-height: 1.25; }
+.fav-head strong { margin: 0; font-size: 1.15rem; }
+.fav .fav-place { font-weight: 600; margin-bottom: 8px; }

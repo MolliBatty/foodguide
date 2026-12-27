@@ -88,13 +88,19 @@
             cardGrid.textContent = "";
             list.forEach((item) => {
                 const card = line(cardGrid, "div", "");
-                card.className = "pick";
-                line(card, "b", item.name);
-                line(card, "strong", item.price ? "$" + item.price.toFixed(2) : "");
-                line(card, "span", item.restaurant);
-                line(card, "span", item.park);
-                line(card, "span", describe(item));
-                card.prepend(window.heartButton(item, showFavorites));
+                card.className = "pick fav";
+
+                const head = line(card, "div", "");
+                head.className = "fav-head";
+                head.appendChild(window.heartButton(item, showFavorites));
+                line(head, "b", item.name);
+                line(head, "strong", item.price ? "$" + item.price.toFixed(2) : "");
+
+                line(card, "span", item.restaurant + ", " + item.park).className = "fav-place";
+                const about = describe(item);
+                if (about) {
+                    line(card, "p", about);
+                }
             });
             if (!list.length) {
                 line(cardGrid, "p", "No favorites yet. Tap a star to add one.");
