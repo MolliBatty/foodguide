@@ -1,0 +1,57 @@
+.fav-tab, .fav-panel { position: fixed; z-index: 20; }
+.fav-tab {
+    right: 0;
+    top: 50%;
+    padding: 12px 14px;
+    font: 600 1.1rem var(--text-font);
+    color: white;
+    background: linear-gradient(135deg, #1b6fd1, #39016A);
+    border: 2px solid var(--secondarycolor);
+    border-right: none;
+    border-radius: 24px 0 0 24px;
+    cursor: pointer;
+}
+.fav-panel {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(280px, 85vw);
+    box-sizing: border-box;
+    padding: 20px;
+    overflow-y: auto;
+    color: white;
+    background: var(--primarycolor);
+    border-left: 3px solid var(--secondarycolor);
+    transform: translateX(100%);
+    visibility: hidden;
+}
+.fav-panel.open { transform: none; visibility: visible; }
+.fav-panel h2 { margin: 12px 0; font: 400 1.7rem var(--main-font); }
+.fav-panel ul { list-style: none; margin: 0 0 20px; padding: 0; }
+.fav-panel li { padding: 10px 0; border-bottom: 1px solid var(--secondarycolor); }
+.fav-panel li b, .fav-panel li span { display: block; }
+.fav-panel li b { color: #a9e4fb; }
+.fav-close {
+    float: right;
+    padding: 6px 14px;
+    font: inherit;
+    color: white;
+    background: none;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 20px;
+    cursor: pointer;
+}
+.fav-all { color: white; font-weight: 600; }
+
+/* Phones: bottom corner, easy to reach with a thumb */
+@media (max-width: 600px) {
+    .fav-tab { top: auto; bottom: 20px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .fav-panel { transition: transform 0.3s ease, visibility 0.3s; }
+    .fav-tab.bounce { animation: bounce 0.4s ease-out; }
+}
+@keyframes bounce {
+    50% { transform: scale(1.18); }
+}
