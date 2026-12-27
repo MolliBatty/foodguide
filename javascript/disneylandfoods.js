@@ -1,4 +1,3 @@
-
 const disneylandFoods = [
   // format (omit meals for anything served all day)
   {
@@ -20,6 +19,7 @@ const disneylandFoods = [
     land: "Tomorrowland",
     category: "Macaron",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 9.49,
     description: "filled with Salted Caramel Buttercream, Chocolate Ganache and Brownie Pieces",
   },
@@ -31,6 +31,7 @@ const disneylandFoods = [
     category: "Beverage",
     price: 7.99,
     description: "Minute Maid® Apple Juice and Apple Syrup topped with Caramel Cold Foam and Sprinkles",
+    season: "Christmas",
   },
   {
     name: "Spaghetti and Meatballs",
@@ -328,6 +329,7 @@ const disneylandFoods = [
     category: "Beverage",
     price: 7.99,
     description: "Minute Maid® Zero Sugar Lemonade and Cranberry & Pear Syrups, garnished with Cranberries",
+    season: "Christmas",
   },
   {
     name: "Peppermint Smore's Hot Chocolate",
@@ -337,6 +339,7 @@ const disneylandFoods = [
     category: "Beverage",
     price: 8.49,
     description: "Hot Chocolate, Peppermint & Toasted Marshmallow Syrups, topped with Whipped Cream, Graham Cracker Crumbs and Chocolate Syrup",
+    season: "Christmas",
   },
   {
     name: "Picnic Time Watermelon Lemonade",
@@ -484,6 +487,7 @@ const disneylandFoods = [
     land: "Tomorrowland",
     category: "Sandwich",
     meals: ["Lunch", "Dinner"],
+    season: "Christmas",
     price: 14.99,
     description: "with Cranberry-Orange Marmalade BBQ Sauce, Provolone, Onion Rings and Arugula, served on a Toasted Bun with your choice of a Cuties® Mandarin Orange or Fries",
   },
@@ -594,6 +598,7 @@ const disneylandFoods = [
     land: "Tomorrowland",
     category: "Parfait",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 7.99,
     description: "Layers of Chocolate Cake, Edible Cookie Dough, Marshmallow Mousse, Chocolate Crunch, Chocolate Mousse and Ganache, finished with Colored Mousse, Star Glitter and Truffle Shell",
   },
@@ -614,6 +619,7 @@ const disneylandFoods = [
     category: "Beverage",
     price: 7.99,
     description: "Sprite® and Pomegranate, Cranberry & Orange Juices, garnished with Cranberries and an Orange Wedge",
+    season: "Christmas",
   },
   {
     name: "Mickey's Ice Cream Bar",
@@ -669,6 +675,7 @@ const disneylandFoods = [
     category: "Ice Cream",
     price: 12.79,
     description: "two scoops of peppermint ice cream with whipped cream, crushed peppermint, and creme-filled cookies in a candy-topped waffle bowl",
+    season: "Christmas",
   },
   {
     name: "Chocolate Chip Cookie Sundae",
@@ -837,6 +844,7 @@ const disneylandFoods = [
     land: "new Orleans Square",
     category: "Cookie",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 8.49,
     description: "Fresh-baked Gingerbread Cookies. Available While Supplies Last",
   },
@@ -847,6 +855,7 @@ const disneylandFoods = [
     land: "new Orleans Square",
     category: "Cookie",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 14.49,
     description: "Fresh-baked Gingerbread Cookies. Available While Supplies Last",
   },
@@ -1017,6 +1026,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: ["Pie", "Soup"],
     meals: ["Lunch", "Dinner"],
+    season: "Christmas",
     price: 7.79,
     description: "Tender Turkey Breast, Potatoes, Peas and Carrots topped with Pie Crust Pieces",
   },
@@ -1027,6 +1037,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Cookie",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 8.99,
     description: "Soft Gingerbread Mickey Cookie. Limit five (5) per person, per transaction",
   },
@@ -1037,6 +1048,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Bread",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 7.99,
     description: "topped with Cream Cheese Glaze and Dried Cranberries, drizzled with White Chocolate",
   },
@@ -1067,6 +1079,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Macaron",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 8.99,
     description: "Green Macaron with Milk Buttercream, filled with Chocolate Cookie Dough",
   },
@@ -1077,6 +1090,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Cookie",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 7.99,
     description: "Shortbread Cookie dipped in White Chocolate with Holiday Sprinkles and Chocolate Mickey Decoration",
   },
@@ -1097,6 +1111,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Macaroon",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 8.99,
     description: "",
   },
@@ -1248,6 +1263,7 @@ const disneylandFoods = [
     land: "Main Street U.S.A.",
     category: "Sandwich",
     meals: ["Lunch", "Dinner"],
+    season: "Christmas",
     price: 15.49,
     description: "Oven-roasted Turkey Breast, Stuffing, Gravy and Cranberry Sauce on Sourdough Bread, served with House-made Chips",
   },
@@ -1339,6 +1355,7 @@ const disneylandFoods = [
     land: "New Orleans Square",
     category: "Treat",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 1.39,
     description: "whipped cocoa peppermint dip",
   },
@@ -1559,6 +1576,7 @@ const disneylandFoods = [
     land: "Fantasyland",
     category: "Pastry",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 7.49,
     description: "Green Mousse with a Brown Sugar Cake and Lingonberry Jam Center, topped with Holiday Sprinkles and a White Chocolate Star",
   },
@@ -1569,6 +1587,7 @@ const disneylandFoods = [
     land: "Fantasyland",
     category: "Cookie",
     meals: ["Dessert"],
+    season: "Christmas",
     price: 8.99,
     description: "Soft Gingerbread Mickey Cookie. Limit five (5) per person, per transaction",
   },
@@ -2176,6 +2195,7 @@ const disneylandFoods = [
     land: "Adventureland",
     category: "Ice Cream",
     meals: ["Dessert"],
+    season: "Halloween",
     price: 7.19,
     description: "Pineapple DOLE Whip® in a Sugar Cone, topped with Halloween Sprinkles",
   },
@@ -2425,5 +2445,3 @@ const disneylandFoods = [
  
 // Items with no `meals` are available any time.
 const servedAt = (item, meal) => !item.meals || item.meals.includes(meal);
- 
-
