@@ -142,3 +142,26 @@ html[data-theme="dark"] .seasonal-popup {
 html[data-theme="dark"] .seasonal-popup h3 { color: #ff8a8f; }
 html[data-theme="dark"] .seasonal-popup h4 { color: #8fe0a8; }
 html[data-theme="dark"] .seasonal-row { background: #241a6b; }
+
+/* Solid Christmas colors, no gradients */
+.seasonal-tab,
+.seasonal-tab:focus-visible {
+    background: #b3122b;
+    border: 4px solid #146b3a;
+    border-right: none;
+    text-shadow: none;
+}
+.seasonal-tab:hover { background: #146b3a; border-color: #b3122b; filter: none; }
+.seasonal-popup { border: 4px solid #146b3a; background: white; }
+.seasonal-row { background: white; }
+html[data-theme="dark"] .seasonal-popup { background: #191056; }
+
+/* Red gradient, green border */
+.seasonal-tab,
+.seasonal-tab:hover,
+.seasonal-tab:focus-visible {
+    background: linear-gradient(to bottom, #8f0d22, #e0343f);
+    border: 4px solid #146b3a;
+    border-right: none;
+}
+.seasonal-tab:hover { filter: brightness(1.12); }
