@@ -108,3 +108,37 @@ html[data-theme="dark"] .seasonal-row .star { -webkit-text-stroke: 0; }
 @keyframes seasonal-up {
     from { transform: translateY(60px); opacity: 0; }
 }
+
+/* Christmas colors */
+.seasonal-tab,
+.seasonal-tab:hover,
+.seasonal-tab:focus-visible {
+    background: linear-gradient(to bottom, #b3122b 0%, #f0545c 50%, #146b3a 72%);
+    border-color: white;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+.seasonal-tab:hover, .seasonal-tab:focus-visible { filter: brightness(1.12); }
+.seasonal-popup {
+    border: 4px solid transparent;
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(135deg, #b3122b 0%, #f0545c 50%, #146b3a 72%) border-box;
+}
+.seasonal-popup::backdrop { background: rgba(10, 60, 35, 0.65); }
+.seasonal-popup h3 { color: #b3122b; }
+.seasonal-popup h4 { color: #146b3a; border-bottom-color: #f0545c; }
+.seasonal-row {
+    background: linear-gradient(135deg, #ffecec, white 50%, #e6f5ea);
+    border-color: #146b3a;
+}
+.seasonal-close, .seasonal-row select { color: #146b3a; border-color: #b3122b; }
+.seasonal-popup h3 + div { scrollbar-color: #b3122b #e6f5ea; }
+
+html[data-theme="dark"] .seasonal-popup {
+    background:
+        linear-gradient(#191056, #191056) padding-box,
+        linear-gradient(135deg, #b3122b 0%, #f0545c 50%, #146b3a 72%) border-box;
+}
+html[data-theme="dark"] .seasonal-popup h3 { color: #ff8a8f; }
+html[data-theme="dark"] .seasonal-popup h4 { color: #8fe0a8; }
+html[data-theme="dark"] .seasonal-row { background: #241a6b; }
