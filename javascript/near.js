@@ -211,7 +211,8 @@ addChoices("What are you craving?", [
     ["Pasta", hasWord("pasta")],
     ["Churros", hasWord("churro")],
     ["Popcorn", hasWord("popcorn")],
-    ["Ice cream", hasWord("ice cream")]
+    ["Ice cream", hasWord("ice cream")],
+    ["Beverages", (item) => [].concat(item.category).some((c) => c === "Beverage" || c === "Smoothie")]
 ]);
 
 // Buttons to see everything in one park or both
