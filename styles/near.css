@@ -426,3 +426,14 @@ header {
 .fav-head b { margin: 0; font-size: 1.3rem; line-height: 1.25; }
 .fav-head strong { margin: 0; font-size: 1.15rem; }
 .fav .fav-place { font-weight: 600; margin-bottom: 8px; }
+
+/* Gold favorite stars, outlined where the background is light */
+body .star,
+html[data-theme] .star {
+    color: #ffc933;
+    -webkit-text-stroke: 1px #39016A;
+}
+html[data-theme="dark"] .star,
+html[data-theme] .near-box .star {
+    -webkit-text-stroke: 0;
+}
