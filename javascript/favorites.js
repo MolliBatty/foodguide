@@ -108,5 +108,6 @@
         }
     }
 
+    window.showFavorites = showFavorites;
     showFavorites();
 })();
