@@ -26,12 +26,12 @@
         }
     }
 
-    // Same rules as Plan Your Day: no drinks, and no desserts as meals
+    // Drinks can only be snacks, and desserts are never meals
     function planPicker(row, food) {
-        if ([].concat(food.category).includes("Beverage")) return;
+        const drink = [].concat(food.category).includes("Beverage");
         const meals = [].concat(food.meals || []);
         const slots = ["Breakfast", "Lunch", "Dinner"].filter(
-            (meal) => meals.includes(meal) && !meals.includes("Dessert")
+            (meal) => !drink && meals.includes(meal) && !meals.includes("Dessert")
         );
         const select = add(row, "select", "");
         select.setAttribute("aria-label", "Add " + food.name + " to your plan");
