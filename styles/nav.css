@@ -48,3 +48,13 @@ body header.site-header { justify-content: flex-end; }
     .site-header nav { margin: 0; }
     .site-header .theme-toggle { left: auto; right: 16px; }
 }
+
+/* Footer sits at the bottom on short pages and moves down as content grows */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+body > main { width: 100%; box-sizing: border-box; }
+body > footer { margin-top: auto; }
