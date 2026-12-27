@@ -165,3 +165,10 @@ html[data-theme="dark"] .seasonal-popup { background: #191056; }
     border-right: none;
 }
 .seasonal-tab:hover { filter: brightness(1.12); }
+
+/* Black pop-up in dark mode */
+html[data-theme="dark"] .seasonal-popup { background: black; }
+html[data-theme="dark"] .seasonal-row,
+html[data-theme="dark"] .seasonal-row select,
+html[data-theme="dark"] .seasonal-close { background: #141414; color: #f2f2f2; }
+html[data-theme="dark"] .seasonal-popup h3 + div { scrollbar-color: #b3122b black; }
