@@ -4,15 +4,15 @@
     const byId = (id) => document.getElementById(id);
     const picker = byId("picker");
 
-    // Drinks are left out. Snacks can be any food.
-    const foods = [...cartFoods, ...disneylandFoods, ...dcaFoods].filter(
-        (food) => food.name && ![].concat(food.category).includes("Beverage")
-    );
+    // Snacks can be any food or drink
+    const foods = [...cartFoods, ...disneylandFoods, ...dcaFoods].filter((food) => food.name);
+    const isDrink = (food) =>
+        [].concat(food.category).some((c) => c === "Beverage" || c === "Smoothie");
 
     // Meals show only foods tagged for them, never desserts. Snacks show everything.
     const fits = (food, slot) => {
         const meals = [].concat(food.meals || []);
-        return slot === "Snacks" || (meals.includes(slot) && !meals.includes("Dessert"));
+        return slot === "Snacks" || (!isDrink(food) && meals.includes(slot) && !meals.includes("Dessert"));
     };
 
     let plan = { Breakfast: [], Lunch: [], Dinner: [], Snacks: [] };
@@ -157,7 +157,7 @@
         if (!found.length) {
             const elsewhere = foods.some((food) => (!park || food.park === park) && matches(food));
             add(box, "p", elsewhere
-                ? "Nothing matching is tagged for " + slot.toLowerCase() + ". Look under Add a snack to see all foods."
+                ? "Nothing matching is tagged for " + slot.toLowerCase() + ". Look under Add a snack to see all foods and drinks."
                 : "No matches. Try another word or choose both parks.");
         }
     }
