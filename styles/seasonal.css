@@ -179,3 +179,16 @@ html[data-theme="dark"] .seasonal-popup h3 + div { scrollbar-color: #b3122b blac
 /* Gold stars in light and dark mode (beats the purple in dark.css) */
 body .seasonal-row .star,
 html[data-theme] .seasonal-row .star { color: #ffc933; }
+
+/* Phones: bottom corner and right side up, like the favorites tab */
+@media (max-width: 600px) {
+    .seasonal-tab {
+        top: auto;
+        bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+        writing-mode: horizontal-tb;
+        padding: 8px 14px;
+        font-size: 1.05rem;
+        transform: none;
+        animation: none;
+    }
+}
