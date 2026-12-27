@@ -1,0 +1,7 @@
+/* Red names and green details for Christmas foods */
+:root { --xmas-red: #b3122b; --xmas-green: #146b3a; }
+/* Lighter shades on dark backgrounds */
+html[data-theme="dark"], .near-box, .fav-panel { --xmas-red: #ff8a8f; --xmas-green: #8fe0a8; }
+
+.christmas b, li.christmas { color: var(--xmas-red) !important; }
+.christmas span, .christmas strong, .christmas p { color: var(--xmas-green) !important; }
